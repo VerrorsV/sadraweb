@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 · Sadra Files</title>
+  <script>
+    // Works for both user sites (owner.github.io) and project sites (owner.github.io/repo/)
+    (function () {
+      var seg = location.pathname.split("/")[1];
+      var project = /\.github\.io$/.test(location.hostname) && seg && !/\./.test(seg) && seg !== "404.html";
+      window.__home = project ? "/" + seg + "/" : "/";
+      var l = document.createElement("link"); l.rel = "stylesheet"; l.href = window.__home + "style.css";
+      document.head.appendChild(l);
+    })();
+  </script>
+</head>
+<body>
+  <main style="text-align:center;padding:90px 20px">
+    <h1 style="font-size:72px;margin:0;color:var(--brand)">404</h1>
+    <p style="color:var(--muted)">صفحه پیدا نشد · Page not found</p>
+    <a class="btn" id="h" href="/">صدرا فایلز · Sadra Files</a>
+  </main>
+  <script>document.getElementById("h").href = window.__home;</script>
+</body>
+</html>

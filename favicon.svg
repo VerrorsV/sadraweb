@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <g id="mark">
+      <path d="M5 4h13l9 9v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4z" fill="#1d3f8f"/>
+      <path d="M18 4l9 9h-8a1 1 0 0 1-1-1V4z" fill="#19a89a"/>
+      <path d="M11 19.5h10M11 23.5h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#mark"/>
+</svg>
